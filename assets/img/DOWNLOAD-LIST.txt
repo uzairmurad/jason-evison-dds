@@ -1,0 +1,13 @@
+# Open each URL in your browser, Save Image As... into assets/img/ using the filename shown.
+pix_smile_evison_clip-300x200.jpg  <-  https://www.jasonevisondds.com/files/2019/10/pix_smile_evison_clip-300x200.jpg
+Jason1.jpg  <-  https://www.jasonevisondds.com/files/2019/11/Jason1.jpg
+Lacy.jpg  <-  https://www.jasonevisondds.com/files/2019/11/Lacy.jpg
+Mandy1.jpg  <-  https://www.jasonevisondds.com/files/2019/11/Mandy1.jpg
+IMG_4519.jpg  <-  https://www.jasonevisondds.com/files/2020/03/IMG_4519.jpg
+AC.jpg  <-  https://www.jasonevisondds.com/files/2020/04/AC.jpg
+IMG_7616-e1585780224211.jpg  <-  https://www.jasonevisondds.com/files/2020/04/IMG_7616-e1585780224211.jpg
+JC.jpg  <-  https://www.jasonevisondds.com/files/2020/04/JC.jpg
+RT.jpg  <-  https://www.jasonevisondds.com/files/2020/04/RT.jpg
+shutterstock_1018816432.jpg  <-  https://www.jasonevisondds.com/wp-content/uploads/sites/3734/2019/10/shutterstock_1018816432.jpg
+shutterstock_117621178.jpg  <-  https://www.jasonevisondds.com/wp-content/uploads/sites/3734/2019/10/shutterstock_117621178.jpg
+Evison_MainLogo_FullColor.png  <-  https://www.jasonevisondds.com/wp-content/uploads/sites/3734/2019/12/Evison_MainLogo_FullColor.png

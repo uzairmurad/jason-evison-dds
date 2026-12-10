@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dentistry | Jason Evison DDS | Ketchikan, AK</title>
+<meta name="description" content="Cosmetic dentistry, dental implants, preventative care, gum disease treatment, dentures, fillings and sedation dentistry in Ketchikan, Alaska.">
+<meta property="og:site_name" content="Jason Evison DDS"><meta property="og:title" content="Dentistry | Jason Evison DDS | Ketchikan, AK"><meta property="og:description" content="Cosmetic dentistry, dental implants, preventative care, gum disease treatment, dentures, fillings and sedation dentistry in Ketchikan, Alaska."><meta property="og:image" content="assets/img/Evison_MainLogo_FullColor.png">
+<meta name="theme-color" content="#17271d">
+<script>
+(function(){
+  /* Keep every picture visible: alternate stock photo or a branded initials tile. */
+  var POOL = ["https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3845806/pexels-photo-3845806.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3845553/pexels-photo-3845553.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3952125/pexels-photo-3952125.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3952127/pexels-photo-3952127.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3952136/pexels-photo-3952136.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4269934/pexels-photo-4269934.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3779711/pexels-photo-3779711.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/3845767/pexels-photo-3845767.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/5622251/pexels-photo-5622251.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4269943/pexels-photo-4269943.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4269696/pexels-photo-4269696.jpeg?auto=compress&cs=tinysrgb&w=1400", "https://images.pexels.com/photos/4270361/pexels-photo-4270361.jpeg?auto=compress&cs=tinysrgb&w=1400"], used = {};
+  function tile(label){var t='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4efe7"/><stop offset="1" stop-color="#9cc3a8"/></linearGradient></defs><rect width="400" height="480" fill="url(#g)"/><text x="200" y="285" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="700" font-size="140" fill="#17271d">'+(label||'')+'</text></svg>';return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(t);}
+  document.addEventListener('error', function(e){
+    var el = e.target; if (!el || el.tagName !== 'IMG') return;
+    var kind = el.getAttribute('data-fb') || 'photo', tries = +(el.getAttribute('data-fb-try') || 0); el.setAttribute('data-fb-try', tries + 1);
+    if (kind.indexOf('portrait') === 0) { el.src = tile(kind.split(':')[1]); return; }
+    if (tries > 4) { el.src = tile(); return; }
+    var h = 0, src = el.getAttribute('src') || ''; for (var i = 0; i < src.length; i++) h = (h * 31 + src.charCodeAt(i)) >>> 0;
+    for (var k = 0; k < POOL.length; k++) { var c = POOL[(h + k + tries) % POOL.length]; if (!used[c] || k === POOL.length - 1) { used[c] = 1; if (c !== src) { el.src = c; return; } } }
+    el.src = tile();
+  }, true);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  /* Calm coaching palette — no orange: deep forest, Denali green, sage mint, warm cream, soft lilac */
+  --color-ink: #17271d; --color-ink-2: #22392b; --color-eagle: #2f6b4a; --color-eagle-2: #24553a; --color-sky: #e4efe7; --color-mist: #f6f3ec;
+  --color-sage: #9cc3a8; --color-lilac: #cbbcff; --color-lilac-2: #ece6ff; --color-aqua: #cbbcff; --color-line: #e5e1d6;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --animate-marquee: marquee 40s linear infinite; --animate-float: float 6s ease-in-out infinite; --animate-float-2: float 7.5s ease-in-out -2.5s infinite;
+  --animate-spin-slow: spin 40s linear infinite; --animate-spin-rev: spin 40s linear infinite reverse; --animate-pulse-ring: pring 2.2s ease-out infinite;
+  @keyframes marquee { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+  @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+  @keyframes pring { 0% { box-shadow: 0 0 0 0 rgb(47 107 74 / .45) } 100% { box-shadow: 0 0 0 16px rgb(47 107 74 / 0) } }
+  @keyframes tickin { 0% { opacity: 0; transform: translateY(30px) rotate(-3deg) scale(.95) } 100% { opacity: 1; transform: none } }
+}
+@layer base {
+  html { overflow-x: clip; scroll-behavior: smooth; }
+  body { @apply bg-mist font-sans text-ink antialiased; overflow-x: clip; }
+  h1, h2, h3 { font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; }
+  em.s { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+  ::selection { @apply bg-lilac text-ink; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-eagle rounded-md; }
+  [hidden] { display: none !important; }
+}
+@layer components {
+  .tag { @apply inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-eagle ring-1 ring-line; }
+  .tag-dark { @apply inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white ring-1 ring-white/20 backdrop-blur-md; }
+  .js [data-reveal] { opacity: 0; transform: translateY(36px); transition: opacity 1s var(--ease-out), transform 1s var(--ease-out); }
+  .js [data-reveal="scale"] { transform: scale(.9); } .js [data-reveal="left"] { transform: translateX(-50px); } .js [data-reveal="right"] { transform: translateX(50px); }
+  .js [data-reveal="clip"] { opacity: 1; transform: none; clip-path: inset(0 0 100% 0 round 2rem); transition: clip-path 1.4s var(--ease-out); }
+  .js [data-reveal].in { opacity: 1; transform: none; } .js [data-reveal="clip"].in { clip-path: inset(0 0 0 0 round 2rem); }
+  [data-reveal][data-d="1"] { transition-delay: .08s; } [data-reveal][data-d="2"] { transition-delay: .16s; } [data-reveal][data-d="3"] { transition-delay: .24s; } [data-reveal][data-d="4"] { transition-delay: .32s; }
+  .js [data-words] .w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .1em; margin-bottom: -.1em; }
+  .js [data-words] .w > span { display: inline-block; transform: translateY(110%); transition: transform 1s var(--ease-out); }
+  .js [data-words].in .w > span { transform: none; }
+  #hdr .hdr-in { transition: background-color .4s, box-shadow .4s; }
+  #hdr.is-solid { @apply shadow-[0_12px_30px_-22px_rgb(23_39_29/.35)]; }
+  .nav-a { @apply px-1 py-2 text-[15px] font-medium text-ink/60 transition hover:text-ink; }
+  .nav-a.is-active { @apply text-ink; }
+  #menu { opacity: 0; visibility: hidden; transform: translateY(-8px) scale(.98); transform-origin: top; transition: opacity .3s, transform .3s var(--ease-out), visibility .3s; } #menu.is-open { opacity: 1; visibility: visible; transform: none; }
+  [data-magnet] { transition: transform .25s var(--ease-out), background-color .3s, color .3s; }
+  [data-tilt] { transition: transform .35s var(--ease-out); }
+  .zoom img { transition: transform 1.2s var(--ease-out); } .zoom:hover img { transform: scale(1.07); }
+  .chip { @apply rounded-full bg-white px-4 py-2 text-sm font-semibold ring-1 ring-line transition hover:ring-eagle; }
+  .chip[aria-pressed="true"] { @apply bg-ink text-white ring-ink; }
+  .svc { transition: opacity .4s, transform .5s var(--ease-out); } .svc.is-out { opacity: .18; transform: scale(.96); }
+  details[open] .faq-ic { transform: rotate(45deg); @apply bg-eagle text-white; }
+  [data-day-row].is-today { @apply bg-lilac !text-ink; }
+  [data-open] .dot { @apply bg-rose-400; } [data-open].is-open .dot { @apply bg-emerald-400; box-shadow: 0 0 0 4px rgb(52 211 153 / .3); }
+  .cday { @apply grid aspect-square place-items-center rounded-xl text-sm font-medium text-ink transition enabled:hover:bg-sky disabled:cursor-not-allowed disabled:text-ink/20; }
+  .cday.is-today { @apply ring-1 ring-eagle/40; }
+  .cday[aria-pressed="true"] { @apply bg-eagle font-semibold text-white shadow-[0_10px_25px_-8px_rgb(47_107_74/.8)]; }
+  .tslot { @apply rounded-xl border border-line bg-white px-2 py-2.5 text-sm font-semibold text-ink transition hover:border-eagle hover:text-eagle; }
+  .tslot[aria-pressed="true"] { @apply border-lilac bg-lilac text-ink shadow-[0_0_0_4px_rgb(203_188_255/.35)]; }
+  [data-slots] > :not(button) { color: rgb(255 255 255 / .6) !important; }
+  .fld { @apply mt-1.5 block w-full rounded-xl border border-line bg-mist px-4 py-3.5 text-ink placeholder:text-ink/35 transition focus:border-eagle focus:bg-white focus:outline-none focus:ring-4 focus:ring-eagle/15; }
+  .fl { @apply text-sm font-medium text-ink/75; }
+  .ticket.is-in { animation: tickin .9s var(--ease-out) both; }
+  .notch { @apply absolute size-8 rounded-full bg-white; }
+  #totop { opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .3s, transform .3s, visibility .3s; } #totop.is-on { opacity: 1; visibility: visible; transform: none; }
+}
+@utility btn { @apply inline-flex items-center justify-center gap-2.5 rounded-full px-6 py-3.5 text-sm font-semibold transition duration-300; }
+@utility btn-green { @apply btn bg-eagle text-white shadow-[0_14px_34px_-14px_rgb(47_107_74/.9)] hover:bg-ink; }
+@utility btn-ink { @apply btn bg-ink text-white hover:bg-eagle; }
+@utility btn-lilac { @apply btn bg-lilac text-ink hover:bg-white; }
+@utility btn-white { @apply btn bg-white text-ink hover:bg-lilac; }
+@utility btn-line { @apply btn border border-ink/15 bg-transparent text-ink hover:border-ink hover:bg-ink hover:text-white; }
+@utility btn-glass { @apply btn border border-white/25 bg-white/10 text-white backdrop-blur-md hover:bg-white hover:text-ink; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+@layer components {
+  .lrow { @apply relative grid grid-cols-[auto_1fr_auto] items-center gap-5 border-b border-white/10 py-6 transition-colors duration-500 sm:gap-10 sm:py-8; }
+  .lrow::before { content: ""; @apply absolute inset-0 origin-bottom scale-y-0 bg-lilac transition-transform duration-500; z-index: 0; } .lrow > * { position: relative; z-index: 1; }
+  .lrow:hover::before { @apply scale-y-100; } .lrow:hover { @apply text-ink; } .lrow:hover .lr-t { @apply text-ink/60; }
+  .lrow .lr-arr { transition: transform .5s var(--ease-out); } .lrow:hover .lr-arr { transform: rotate(-45deg); @apply bg-ink text-lilac; }
+  [data-float] { opacity: 0; transition: opacity .3s; } [data-float].on { opacity: 1; }
+  .shine { position: relative; overflow: hidden; } .shine::after { content: ""; position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .4), transparent); animation: shine 3.5s ease-in-out infinite; pointer-events: none; }
+  @keyframes shine { 0%, 60% { transform: translateX(-120%) skewX(-20deg) } 100% { transform: translateX(260%) skewX(-20deg) } }
+}</style>
+<script src="assets/ev.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Jason Evison DDS", "url": "https://www.jasonevisondds.com", "telephone": "+1-907-225-8228", "faxNumber": "+1-907-225-8224", "slogan": "Healthy Smiles Start Here.", "address": {"@type": "PostalAddress", "streetAddress": "1621 Tongass Ave. Suite 103", "addressLocality": "Ketchikan", "addressRegion": "AK", "postalCode": "99901", "addressCountry": "US"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "08:00", "closes": "15:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "12:00"}], "paymentAccepted": "Visa, MasterCard, Apple Pay, Discover, American Express, CareCredit", "sameAs": ["https://www.facebook.com/JasonEvisonDDS/"]}</script>
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[99] focus:rounded-full focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
+<div class="fixed inset-x-0 top-0 z-[70] h-1"><div id="progress" class="h-full origin-left scale-x-0 bg-gradient-to-r from-eagle via-sage to-lilac"></div></div>
+<header id="hdr" class="fixed inset-x-0 top-0 z-50 border-b border-line bg-white transition-shadow duration-300">
+  <div class="hdr-in mx-auto flex h-[76px] max-w-[1600px] items-center justify-between gap-4 px-5 sm:px-8 lg:grid lg:grid-cols-[1fr_auto_1fr]">
+    <a href="index.html" aria-label="Jason Evison DDS home" class="shrink-0 justify-self-start"><img src="assets/img/Evison_MainLogo_FullColor.png" alt="Jason Evison DDS" class="h-9 sm:h-10 w-auto" data-fb="hide" onerror="this.onerror=null;if(this.parentNode){this.insertAdjacentHTML('afterend','<span class=&quot;text-lg font-bold&quot;>Jason Evison <em class=&quot;s text-eagle&quot;>DDS</em></span>');this.remove()}"></a>
+    <nav class="hidden items-center gap-8 lg:flex" aria-label="Main"><a href="index.html" class="nav-a ">Home</a><a href="about.html" class="nav-a ">About</a><a href="dentistry.html" class="nav-a is-active">Dentistry</a><a href="patients.html" class="nav-a ">Patients</a><a href="contact.html" class="nav-a ">Contact</a></nav>
+    <div class="flex items-center gap-2 justify-self-end">
+      <a href="contact.html#book" data-magnet class="group hidden items-center gap-3 rounded-full bg-ink py-1.5 pl-5 pr-1.5 text-sm font-semibold text-white transition hover:bg-eagle sm:inline-flex">Book an Appointment <span class="grid size-9 place-items-center rounded-full bg-lilac text-ink transition duration-500 group-hover:rotate-90"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v16M5.1 8l13.8 8M5.1 16l13.8-8"/></svg></span></a>
+      <button type="button" data-menu aria-controls="menu" aria-expanded="false" aria-label="Open menu" class="grid size-11 place-items-center rounded-full bg-ink text-white lg:hidden"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+  <div id="menu" class="absolute inset-x-3 top-full mt-2 rounded-3xl bg-white p-4 shadow-2xl ring-1 ring-line lg:hidden" role="dialog" aria-label="Menu">
+    <nav aria-label="Mobile"><a href="index.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-xl font-semibold hover:bg-sky">Home<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="about.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-xl font-semibold hover:bg-sky">About<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="dentistry.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-xl font-semibold hover:bg-sky">Dentistry<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="patients.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-xl font-semibold hover:bg-sky">Patients<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html" class="flex items-center justify-between rounded-xl px-3 py-3.5 text-xl font-semibold hover:bg-sky">Contact<svg class="size-5 text-eagle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
+    <div class="mt-3 grid gap-2 border-t border-line pt-4"><a href="contact.html#book" class="btn-green">Book a visit</a><a href="tel:+19072258228" class="btn-line"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (907) 225-8228</a></div>
+  </div>
+</header>
+<main id="main">
+<section class="relative overflow-hidden px-3 pt-[88px] sm:px-5 sm:pt-[92px]">
+  <div class="relative overflow-hidden rounded-[2rem] bg-ink text-white">
+    <div data-parallax=".08" class="absolute -inset-y-20 inset-x-0"><img src="assets/img/shutterstock_117621178.jpg" alt="" loading="lazy" decoding="async" loading="eager" fetchpriority="high" class="size-full object-cover opacity-45"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-ink/20"></div>
+    <div class="relative mx-auto max-w-[1320px] px-5 pb-16 pt-24 text-center sm:px-8 lg:pb-24 lg:pt-32">
+      <span data-reveal class="tag-dark">Dentistry</span><h1 data-words class="mx-auto mt-6 max-w-4xl text-5xl sm:text-7xl">Full-scope <em class="s text-lilac">care</em> for every smile.</h1>
+      <p data-reveal data-d="2" class="mx-auto mt-6 max-w-xl text-lg text-white/75">From cleanings and sealants to implants and dentures — all in one office.</p></div>
+  </div>
+</section>
+<section class="mx-auto max-w-[1320px] px-5 pt-16 sm:px-8"><div class="flex flex-wrap gap-2"><a href="#cosmetic" class="chip">General &amp; Cosmetic</a><a href="#implants" class="chip">Dental Implants</a><a href="#prevent" class="chip">Preventative Care</a><a href="#gum" class="chip">Gum Disease Treatment</a><a href="#dentures" class="chip">Dentures</a><a href="#sedation" class="chip">Sedation &amp; Comfort</a></div></section>
+<div class="mx-auto max-w-[1320px] px-5 pb-16 pt-8 sm:px-8"><section id="cosmetic" class="scroll-mt-32 grid gap-8 border-t border-line py-14 lg:grid-cols-12">
+  <div class="lg:col-span-5 "><span data-reveal class="tag">01</span><h2 data-words class="mt-4 text-4xl sm:text-5xl">General &amp; Cosmetic</h2>
+    <div class="mt-6 flex flex-wrap gap-2"><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Teeth whitening</span><span data-reveal data-d="1" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Inlays &amp; onlays</span><span data-reveal data-d="2" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Dental crowns</span><span data-reveal data-d="3" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Dental bonding</span><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Veneers</span></div>
+    <a data-reveal href="contact.html?service=cosmetic#book" class="btn-green mt-8">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div data-reveal="clip" class="zoom relative min-h-[280px] overflow-hidden rounded-[2rem] lg:col-span-7"><img src="assets/img/pix_smile_evison_clip-300x200.jpg" alt="General and Cosmetic" loading="lazy" decoding="async"  class="absolute inset-0 size-full object-cover"></div>
+</section><section id="implants" class="scroll-mt-32 grid gap-8 border-t border-line py-14 lg:grid-cols-12">
+  <div class="lg:col-span-5 lg:order-2"><span data-reveal class="tag">02</span><h2 data-words class="mt-4 text-4xl sm:text-5xl">Dental Implants</h2>
+    <div class="mt-6 flex flex-wrap gap-2"><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Replacement teeth that look, feel and function like natural teeth</span></div>
+    <a data-reveal href="contact.html?service=implants#book" class="btn-green mt-8">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div data-reveal="clip" class="zoom relative min-h-[280px] overflow-hidden rounded-[2rem] lg:col-span-6 lg:order-1 lg:col-start-1"><img src="https://images.pexels.com/photos/6529016/pexels-photo-6529016.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Dental Implants" loading="lazy" decoding="async"  class="absolute inset-0 size-full object-cover"></div>
+</section><section id="implant-videos" class="scroll-mt-32 border-t border-line py-14"><div class="max-w-3xl"><span data-reveal class="tag">Watch &amp; learn</span><h2 data-words class="mt-4 text-4xl sm:text-5xl">Dental implants, <em class="s text-eagle">explained.</em></h2></div><div class="mt-10 grid gap-8 md:grid-cols-2"><div data-reveal data-d="0"><button type="button" data-wistia="" aria-label="Play video: Dental Implants" class="group relative block aspect-video w-full overflow-hidden rounded-[2rem] bg-ink ring-1 ring-line"><img src="https://embed-ssl.wistia.com/deliveries/c4b8f4defc8ccf194c968afe8b6cf5df.webp?image_crop_resized=960x540" alt="" loading="lazy" decoding="async" class="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-105"><span class="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent"></span><span class="absolute inset-0 grid place-items-center"><span class="play grid size-20 place-items-center rounded-full bg-white/90 text-ink shadow-2xl ring-8 ring-white/25 transition duration-500 group-hover:scale-110"><svg class="ml-1 size-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></button><h3 class="mt-5 text-2xl">Dental Implants</h3><p class="mt-1 text-sm text-ink/60">What an implant is and how it replaces a missing tooth.</p></div><div data-reveal data-d="1"><button type="button" data-wistia="" aria-label="Play video: The implant procedure" class="group relative block aspect-video w-full overflow-hidden rounded-[2rem] bg-ink ring-1 ring-line"><img src="https://embed-ssl.wistia.com/deliveries/bd913dec5b4135e9080d972058122f95.webp?image_crop_resized=960x540" alt="" loading="lazy" decoding="async" class="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-105"><span class="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent"></span><span class="absolute inset-0 grid place-items-center"><span class="play grid size-20 place-items-center rounded-full bg-white/90 text-ink shadow-2xl ring-8 ring-white/25 transition duration-500 group-hover:scale-110"><svg class="ml-1 size-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></button><h3 class="mt-5 text-2xl">The implant procedure</h3><p class="mt-1 text-sm text-ink/60">Step by step, from placement to the final crown.</p></div></div>
+</section><section id="prevent" class="scroll-mt-32 grid gap-8 border-t border-line py-14 lg:grid-cols-12">
+  <div class="lg:col-span-5 "><span data-reveal class="tag">03</span><h2 data-words class="mt-4 text-4xl sm:text-5xl">Preventative Care</h2>
+    <div class="mt-6 flex flex-wrap gap-2"><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Exams &amp; check-ups</span><span data-reveal data-d="1" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Oral hygiene</span><span data-reveal data-d="2" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Child dentistry</span><span data-reveal data-d="3" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Teeth cleaning</span><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Sealants</span><span data-reveal data-d="1" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Extractions</span><span data-reveal data-d="2" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Arestin</span></div>
+    <a data-reveal href="contact.html?service=prevent#book" class="btn-green mt-8">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div data-reveal="clip" class="zoom relative min-h-[280px] overflow-hidden rounded-[2rem] lg:col-span-5 lg:col-start-8"><img src="https://images.pexels.com/photos/4269696/pexels-photo-4269696.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Preventative Care" loading="lazy" decoding="async"  class="absolute inset-0 size-full object-cover"></div>
+</section><section id="gum" class="scroll-mt-32 grid gap-8 border-t border-line py-14 lg:grid-cols-12">
+  <div class="lg:col-span-5 "><span data-reveal class="tag">04</span><h2 data-words class="mt-4 text-4xl sm:text-5xl">Gum Disease Treatment</h2>
+    <div class="mt-6 flex flex-wrap gap-2"><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Periodontal maintenance</span><span data-reveal data-d="1" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Laser therapy</span><span data-reveal data-d="2" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Scaling &amp; root planing</span></div>
+    <a data-reveal href="contact.html?service=gum#book" class="btn-green mt-8">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div data-reveal="clip" class="zoom relative min-h-[280px] overflow-hidden rounded-[2rem] lg:col-span-7"><img src="https://images.pexels.com/photos/3845806/pexels-photo-3845806.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Gum Disease Treatment" loading="lazy" decoding="async"  class="absolute inset-0 size-full object-cover"></div>
+</section><section id="dentures" class="scroll-mt-32 grid gap-8 border-t border-line py-14 lg:grid-cols-12">
+  <div class="lg:col-span-5 lg:order-2"><span data-reveal class="tag">05</span><h2 data-words class="mt-4 text-4xl sm:text-5xl">Dentures</h2>
+    <div class="mt-6 flex flex-wrap gap-2"><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Immediate</span><span data-reveal data-d="1" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Implant-retained</span><span data-reveal data-d="2" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Partial</span><span data-reveal data-d="3" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Relines</span><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Rebase &amp; repairs</span><span data-reveal data-d="1" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Soft liners</span></div>
+    <a data-reveal href="contact.html?service=dentures#book" class="btn-green mt-8">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div data-reveal="clip" class="zoom relative min-h-[280px] overflow-hidden rounded-[2rem] lg:col-span-6 lg:order-1 lg:col-start-1"><img src="https://images.pexels.com/photos/3845553/pexels-photo-3845553.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Dentures" loading="lazy" decoding="async"  class="absolute inset-0 size-full object-cover"></div>
+</section><section id="sedation" class="scroll-mt-32 grid gap-8 border-t border-line py-14 lg:grid-cols-12">
+  <div class="lg:col-span-5 "><span data-reveal class="tag">06</span><h2 data-words class="mt-4 text-4xl sm:text-5xl">Sedation &amp; Comfort</h2>
+    <div class="mt-6 flex flex-wrap gap-2"><span data-reveal data-d="0" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Dental anxiety &amp; phobia</span><span data-reveal data-d="1" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Nitrous oxide</span><span data-reveal data-d="2" class="rounded-full bg-white px-4 py-2 text-sm font-medium ring-1 ring-line">Fillings — composite &amp; amalgam</span></div>
+    <a data-reveal href="contact.html?service=sedation#book" class="btn-green mt-8">Book <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div data-reveal="clip" class="zoom relative min-h-[280px] overflow-hidden rounded-[2rem] lg:col-span-5 lg:col-start-8"><img src="https://images.pexels.com/photos/4269934/pexels-photo-4269934.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Sedation and Comfort" loading="lazy" decoding="async"  class="absolute inset-0 size-full object-cover"></div>
+</section></div></main><section class="px-3 pb-3 sm:px-5 sm:pb-5">
+  <div class="relative overflow-hidden rounded-[2.5rem] bg-ink text-white">
+    <div class="absolute inset-0 opacity-30"><img src="assets/img/shutterstock_117621178.jpg" alt="" loading="lazy" decoding="async"  class="size-full object-cover"></div><div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/40"></div>
+    <div class="relative mx-auto grid max-w-[1320px] items-center gap-10 px-6 py-20 sm:px-12 lg:grid-cols-[1.2fr_.8fr] lg:py-28">
+      <div><span data-reveal class="tag-dark"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Save your spot</span><h2 data-words class="mt-6 text-5xl sm:text-7xl">Healthy smiles <em class="s text-lilac">start here.</em></h2>
+        <div data-reveal data-d="2" class="mt-10 flex flex-wrap gap-3"><a href="contact.html#book" data-magnet class="btn-lilac"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Pick a day &amp; time</a><a href="tel:+19072258228" class="btn-glass"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (907) 225-8228</a></div></div>
+      <div data-reveal data-d="2" class="flex flex-col items-start gap-6 lg:items-end"><div class="pointer-events-none relative grid size-36 place-items-center animate-float" aria-hidden="true">
+  <svg viewBox="0 0 200 200" class="absolute inset-0 size-full animate-spin-slow"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+    <circle cx="100" cy="100" r="98" fill="var(--color-lilac)"/><text font-family="Manrope,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="2" fill="var(--color-ink)"><textPath href="#circ" textLength="486" lengthAdjust="spacing">ACCEPTING NEW PATIENTS · KETCHIKAN · </textPath></text></svg>
+  <span class="relative grid size-14 place-items-center rounded-full bg-ink text-lilac"><svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 7 .6 3 1 6.5 2.8 6.5 1.6 0 1.7-4.5 4.2-4.5s2.6 4.5 4.2 4.5c1.8 0 2.2-3.5 2.8-6.5.5-2.5 2-4 2-7C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3Z"/></svg></span></div><div data-countdown class="rounded-3xl bg-white/10 text-white ring-1 ring-white/15 backdrop-blur-xl p-5">
+  <p class="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest"><span class="size-2 rounded-full bg-lilac animate-pulse-ring"></span><span data-cd-label>Doors open in</span></p>
+  <div class="mt-3 flex items-center gap-3"><div class="text-center"><p data-cd-d class="text-4xl font-extrabold tabular-nums sm:text-5xl">00</p><p class="mt-1 text-[10px] font-semibold uppercase tracking-widest opacity-55">days</p></div><span class="text-3xl font-bold opacity-30">:</span><div class="text-center"><p data-cd-h class="text-4xl font-extrabold tabular-nums sm:text-5xl">00</p><p class="mt-1 text-[10px] font-semibold uppercase tracking-widest opacity-55">hrs</p></div><span class="text-3xl font-bold opacity-30">:</span><div class="text-center"><p data-cd-m class="text-4xl font-extrabold tabular-nums sm:text-5xl">00</p><p class="mt-1 text-[10px] font-semibold uppercase tracking-widest opacity-55">min</p></div><span class="text-3xl font-bold opacity-30">:</span><div class="text-center"><p data-cd-s class="text-4xl font-extrabold tabular-nums sm:text-5xl">00</p><p class="mt-1 text-[10px] font-semibold uppercase tracking-widest opacity-55">sec</p></div></div>
+  <p data-cd-when class="mt-3 text-xs opacity-60">Mon – Thu 8 – 3 · Fri 8 – 12</p></div></div>
+    </div>
+  </div>
+</section>
+<footer class="bg-white">
+  <div class="mx-auto max-w-[1320px] px-5 pb-28 pt-16 sm:px-8 md:pb-10">
+    <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+      <div><img src="assets/img/Evison_MainLogo_FullColor.png" alt="Jason Evison DDS" class="h-12 w-auto" data-fb="hide" onerror="this.onerror=null;if(this.parentNode){this.insertAdjacentHTML('afterend','<span class=&quot;text-lg font-bold&quot;>Jason Evison <em class=&quot;s text-eagle&quot;>DDS</em></span>');this.remove()}"><p class="mt-5 max-w-xs text-sm leading-relaxed text-ink/60">Comprehensive preventative and restorative dentistry in a friendly environment — proudly serving Southeast Alaska.</p>
+        <a href="https://www.facebook.com/JasonEvisonDDS/" target="_blank" rel="noopener" class="btn-line mt-5 !px-4 !py-2 text-xs">Facebook <svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      <div><p class="text-sm font-bold">Explore</p><ul class="mt-4 space-y-2.5 text-sm text-ink/60"><li><a href="index.html"  class="hover:text-eagle">Home</a></li><li><a href="about.html"  class="hover:text-eagle">About</a></li><li><a href="dentistry.html"  class="hover:text-eagle">Dentistry</a></li><li><a href="patients.html"  class="hover:text-eagle">Patients</a></li><li><a href="contact.html"  class="hover:text-eagle">Contact</a></li></ul></div><div><p class="text-sm font-bold">Patients</p><ul class="mt-4 space-y-2.5 text-sm text-ink/60"><li><a href="https://www.jasonevisondds.com/make-a-payment/" target=_blank rel=noopener class="hover:text-eagle">Make a payment ↗</a></li><li><a href="https://www.jasonevisondds.com/patient-registration/" target=_blank rel=noopener class="hover:text-eagle">Patient registration ↗</a></li><li><a href="patients.html#insurance"  class="hover:text-eagle">Insurance</a></li><li><a href="patients.html#faq"  class="hover:text-eagle">FAQ</a></li></ul></div><div><p class="text-sm font-bold">Visit</p><ul class="mt-4 space-y-2.5 text-sm text-ink/60"><li><a href="https://www.google.com/maps/dir/?api=1&destination=1621+Tongass+Ave.+Suite+103++Ketchikan+AK+99901" target=_blank rel=noopener class="hover:text-eagle">1621 Tongass Ave. Suite 103</a></li><li><a href="https://www.google.com/maps/dir/?api=1&destination=1621+Tongass+Ave.+Suite+103++Ketchikan+AK+99901" target=_blank rel=noopener class="hover:text-eagle">Ketchikan, AK 99901</a></li><li><a href="tel:+19072258228"  class="hover:text-eagle">(907) 225-8228</a></li><li><a href="contact.html"  class="hover:text-eagle">Fax (907) 225-8224</a></li></ul></div>
+    </div>
+    <div class="mt-12 overflow-hidden"><p class="text-center font-serif text-[14vw] italic leading-none text-sky lg:text-[10.5rem]">Healthy smiles</p></div>
+    <div class="flex flex-col justify-between gap-2 border-t border-line pt-6 text-xs text-ink/45 sm:flex-row"><p>© <span data-year>2026</span> Jason Evison DDS. All rights reserved.</p><p>Mon – Thu 8 – 3 · Fri 8 – 12</p></div>
+  </div>
+</footer>
+<button type="button" id="totop" aria-label="Back to top" class="fixed bottom-24 right-4 z-40 grid size-12 place-items-center rounded-full bg-eagle text-white shadow-lg md:bottom-6 md:right-6"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+<nav class="fixed inset-x-3 bottom-3 z-40 grid grid-cols-2 gap-2 rounded-full bg-ink/95 p-1.5 text-white shadow-2xl backdrop-blur md:hidden" aria-label="Quick actions">
+  <a href="tel:+19072258228" class="flex items-center justify-center gap-2 rounded-full py-3 text-sm font-semibold"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Call</a>
+  <a href="contact.html#book" class="rounded-full bg-lilac py-3 text-center text-sm font-semibold text-ink">Book a visit</a>
+</nav>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('[data-wistia]'); if (!b) return;
+  var id = b.getAttribute('data-wistia'); if (!id) return;
+  var f = document.createElement('iframe');
+  f.src = 'https://fast.wistia.net/embed/iframe/' + id + '?autoPlay=true&videoFoam=true';
+  f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
+  f.className = 'aspect-video w-full rounded-[2rem]'; b.replaceWith(f);
+});
+</script>
+<style>[data-wistia=""] .play { opacity: .55; } [data-wistia=""] { cursor: default; }</style>
+</body>
+</html>
